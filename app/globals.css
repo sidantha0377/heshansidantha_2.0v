@@ -13,6 +13,9 @@
   --cta-fg: #ffffff;
   --cta-btn: #ffffff;
   --cta-btn-fg: #00853f;
+  --font-display: "Space Grotesk Variable";
+  --font-body: "Manrope Variable";
+  --font-mono: "JetBrains Mono Variable";
   --display: var(--font-display), system-ui, sans-serif;
   --body: var(--font-body), system-ui, sans-serif;
   --mono: var(--font-mono), ui-monospace, monospace;
