@@ -13,8 +13,8 @@ export default function Home() {
       <Nav />
       <div className="view">
         <Hero />
-        <CoreStrengths />
         <About />
+        <CoreStrengths />
         <Experience />
         <FeaturedProjects />
         <Contact />

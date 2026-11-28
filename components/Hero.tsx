@@ -15,11 +15,18 @@ export default function Hero() {
       </header>
       <div className="side">
         <div className="card now">
-          <span className="label">Currently</span>
+          {/* <span className="label">Currently</span>
           <h2>SE Intern @ FACTn Software</h2>
-          <p>Apr – Oct 2026</p>
+          <p>Apr – Oct 2026</p> */}
+          <img
+            src="/img/hs.png"
+            alt="Heshan Sidantha"
+            width={640}
+            height={800}
+            className="portrait"
+          />
         </div>
-        <div className="card stack">
+        {/* <div className="card stack">
           <span className="label">The stack</span>
           <ul>
             <li><i>01</i>Web apps<span>full-stack</span></li>
@@ -27,7 +34,7 @@ export default function Hero() {
             <li><i>03</i>Architecture<span>DSA</span></li>
             <li><i>04</i>Hardware<span>IoT</span></li>
           </ul>
-        </div>
+        </div> */}
       </div>
     </div>
   );

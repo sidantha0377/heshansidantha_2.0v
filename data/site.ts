@@ -1,8 +1,8 @@
 export const site = {
   name: "Heshan Sidantha",
   email: "heshansidantha357@gmail.com",
-  resumeUrl: "#",
-  links: { github: "#", medium: "#", linkedin: "#", instagram: "#", factn: "#" },
+  resumeUrl: "/doc/Heshan%20Sidantha.pdf",
+  links: { github: "https://github.com/sidantha0377", medium: "https://medium.com/@heshsid", linkedin: "https://www.linkedin.com/in/heshan-sidantha-5b9925296/", instagram: "https://www.instagram.com/heshan_sidantha", factn: "https://factnsoftware.com/" },
 };
 
 export type Project = {
