@@ -26,7 +26,7 @@ export const projects: Project[] = [
     description:
       "A collection of tools for creating stunning CSS backgrounds without the guesswork. Design warp grids, flowing patterns and layered effects with live controls, preview them instantly, and copy production-ready CSS straight into your project. No images, no heavy libraries, just lightweight code that looks great on any screen.",
     tags: ["CSS", "Live preview", "Generator"],
-    href: "#",
+    href: "https://driftfield-nine.vercel.app/",
     ongoing: true,
   },
   {
@@ -39,7 +39,7 @@ export const projects: Project[] = [
     description:
       "A neuromorphic-inspired perception system combining a software-based spiking neural network for obstacle detection with a tether-based geometric model for 3D positioning, delivering competitive accuracy at a fraction of the computational cost.",
     tags: ["SNN", "3D positioning", "Robotics"],
-    href: "#",
+    href: "https://cepdnaclk.github.io/e20-4yp-Neuromorphic-Smart-Sensor-for-Autonomous-Underwater-Vehicles/",
   },
   {
     title: "SecureX Smart Locker System",
@@ -51,7 +51,7 @@ export const projects: Project[] = [
     description:
       "An IoT-based system that provides secure storage in shared spaces such as universities, gyms and offices. It offers real-time locker availability, biometric access and alternative location suggestions when lockers are full. Users can manage their lockers through a mobile app.",
     tags: ["IoT", "Biometrics", "Mobile"],
-    href: "#",
+    href: "https://cepdnaclk.github.io/e20-3yp-Smart-Locker-System/",
   },
   {
     title: "FoodBuddy – Food Waste Reduction Platform",
@@ -63,7 +63,7 @@ export const projects: Project[] = [
     description:
       "A solution for restaurant food waste. Restaurants display their unsold food items with attractive discounts, and users can see those offers from nearby restaurants.",
     tags: ["Web app", "Geo", "Marketplace"],
-    href: "#",
+    href: "https://projects.ce.pdn.ac.lk/co227/e20/Food-Buddy/",
   },
   {
     title: "iHeart",
@@ -73,7 +73,7 @@ export const projects: Project[] = [
     description:
       "A heart disease prediction system that uses neural networks to analyze key health data such as age, blood pressure and cholesterol levels. It gives users a risk assessment and personalized recommendations for preventing cardiovascular issues, enabling early detection and promoting heart health awareness.",
     tags: ["Neural networks", "Prediction", "Health"],
-    href: "#",
+    href: "https://cepdnaclk.github.io/e20-co542-heart-disease-prediction/",
   },
 ];
 

@@ -7,6 +7,7 @@
   --faint: #8a9b90;
   --accent: #00853f;
   --tint: #e1f1e5;
+  --tint-side: #e1f1e5;
   --on-accent: #ffffff;
   --cta: #00853f;
   --cta-fg: #ffffff;
@@ -27,6 +28,7 @@
     --faint: #6f877a;
     --accent: #3ddc84;
     --tint: #173325;
+    --tint-side: #e1f1e5;
     --on-accent: #06150d;
     --cta: #0b6b35;
     --cta-fg: #ffffff;
@@ -272,7 +274,7 @@ nav button svg {
   display: flex;
   flex: 1;
   min-height: 0;
-  background: var(--tint);
+  background: var(--tint-side);
   border-color: transparent
 }
 

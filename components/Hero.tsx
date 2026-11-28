@@ -19,7 +19,7 @@ export default function Hero() {
           <h2>SE Intern @ FACTn Software</h2>
           <p>Apr – Oct 2026</p> */}
           <img
-            src="/img/hs.png"
+            src="/img/hs_1.png"
             alt="Heshan Sidantha"
             width={640}
             height={800}
