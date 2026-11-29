@@ -780,6 +780,22 @@ footer small {
 }
 
 @media (max-width:480px) {
+  nav {
+    max-width: 100%;
+    overflow-x: auto;
+    justify-content: flex-start;
+    scrollbar-width: none
+  }
+
+  nav::-webkit-scrollbar {
+    display: none
+  }
+
+  nav a,
+  nav button {
+    flex-shrink: 0
+  }
+
   .card {
     padding: 22px
   }
